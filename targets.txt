@@ -1,0 +1,2 @@
+# 每行一个目标 URL（仅扫描你拥有或已授权的目标）
+https://example.com
